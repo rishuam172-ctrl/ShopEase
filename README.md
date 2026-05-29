@@ -32,7 +32,7 @@ A modern e-commerce web application built using React, TypeScript, Vite, Redux T
 
 ### 1. Clone the Repository
 
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/rishuam172-ctrl/ShopEase.git
 
 ## Install Dependencies
 - npm install
