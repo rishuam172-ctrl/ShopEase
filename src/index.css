@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Space Grotesk",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #06070b;
+  background: #e6e8ee;
+}
+
+code,
+.mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+::selection {
+  background: #22d3ee40;
+  color: #e6fcff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c12;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c2230;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3246;
+}
+
+@layer base {
+  :root {
+    --background: 230 25% 5%;
+    --foreground: 220 15% 92%;
+    --card: 230 22% 8%;
+    --card-foreground: 220 15% 92%;
+    --popover: 230 22% 8%;
+    --popover-foreground: 220 15% 92%;
+    --primary: 174 80% 50%;
+    --primary-foreground: 230 40% 5%;
+    --secondary: 230 18% 14%;
+    --secondary-foreground: 220 15% 92%;
+    --muted: 230 15% 14%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 160 84% 45%;
+    --accent-foreground: 230 40% 5%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 230 15% 18%;
+    --input: 230 15% 16%;
+    --ring: 174 80% 50%;
+    --radius: 0.75rem;
+  }
+  .light {
+    --background: 40 30% 97%;
+    --foreground: 230 25% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 230 25% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 25% 10%;
+    --primary: 188 90% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 230 15% 94%;
+    --secondary-foreground: 230 25% 10%;
+    --muted: 230 15% 94%;
+    --muted-foreground: 230 10% 40%;
+    --accent: 160 70% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 230 15% 88%;
+    --input: 230 15% 90%;
+    --ring: 188 90% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(34, 211, 238, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0);
+  }
+}
